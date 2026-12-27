@@ -1,0 +1,10 @@
+Sat Dec 26 11:57:14 PM UTC 2026
+Docker version 29.10.2-3, build 57d3ebd50e85d419aea23dcbab0d012e0863e930
+Terraform v1.17.3
+on linux_amd64
+
+aws-cli/2.44.8 Python/3.14.10 Linux/6.8.0-1073-azure exe/x86_64.ubuntu.24
+Client Version: v1.38.0
+Kustomize Version: v5.8.3
+Version: 0.69.3
+kind v0.33.0 go1.26.7 linux/amd64
